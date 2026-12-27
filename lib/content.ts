@@ -1,7 +1,7 @@
 export const site = {
   url:
     process.env.NEXT_PUBLIC_SITE_URL ||
-    "https://harshith-varma-portfolio.vercel.app",
+    "https://harshithvarma.vercel.app",
   handle: "harshithvarma.dev",
 };
 
@@ -17,12 +17,13 @@ export const person = {
     "I create immersive gameplay experiences using Unity, Unreal Engine, and Roblox Studio. Passionate about gameplay programming, level design, AI systems, and interactive environments.",
   availability: "Open to game studio roles",
   location: "Hyderabad, India",
-  email: "varmazenitsu04@gmail.com",
+  email: "harshithvarma50@gmail.com",
   phone: "+91 9908896811",
   phoneHref: "+919908896811",
   github: "https://github.com/varmazenitsu04-creator",
   linkedin: "https://linkedin.com/in/harshith-varma-ba657729a",
   resume: "/resume.pdf",
+  itch: "https://harshith-varma.itch.io/",
   careerGoal:
     "Join a professional game studio and create immersive, polished gameplay experiences.",
   focus: [
@@ -49,10 +50,10 @@ export type Stat = {
 };
 
 export const stats: Stat[] = [
-  { value: 10, suffix: "+", label: "Projects completed" },
+  { value: 5, label: "Selected projects" },
   { value: 3, label: "Game engines" },
-  { value: 4, label: "Languages" },
-  { value: 5, label: "Shipped prototypes" },
+  { value: 2, label: "Programming languages" },
+  { value: 2, suffix: "nd", label: "IGDC Web Game" },
 ];
 
 export const statusLines = [
@@ -71,90 +72,146 @@ export type Project = {
   tech: string[];
   highlights: string[];
   accent: string;
+  image?: string;
+  imageAlt?: string;
+  demoUrl?: string;
+  role?: string;
+  status?: string;
 };
 
 export const projects: Project[] = [
   {
-    slug: "earths-last-hope",
-    index: "01",
-    title: "Earth's Last Hope",
-    kind: "Sci-fi survival",
-    year: "Unity",
-    description:
-      "A cinematic sci-fi survival game featuring immersive storytelling, exploration, environmental puzzles, and action gameplay inspired by retro-futuristic science fiction.",
-    tech: ["Unity", "C#", "Level Design"],
-    highlights: [
-      "Cinematic storytelling beats",
-      "Environmental puzzle design",
-      "Exploration & action loop",
+    "slug": "blastbox",
+    "index": "01",
+    "title": "BlastBox",
+    "kind": "Physics puzzle",
+    "year": "Unity",
+    "description": "A physics puzzle game where players destroy crates and trigger chain reactions to guide a ball into a basket.",
+    "tech": [
+      "Unity",
+      "Web Game",
+      "Physics"
     ],
-    accent: "#E9C46A",
+    "highlights": [
+      "Led game design and collaborated on development.",
+      "Helped create the playable physics puzzle experience."
+    ],
+    "accent": "#E9C46A",
+    "image": "/projects/blastbox-cover.png",
+    "imageAlt": "BlastBox title screen",
+    "demoUrl": "https://manishchetla.itch.io/blastbox",
+    "role": "Lead Game Designer · Game Developer",
+    "status": "IGDC runner-up"
   },
   {
-    slug: "laboratory-escape",
-    index: "02",
-    title: "Laboratory Escape",
-    kind: "First-person puzzle",
-    year: "Unity",
-    description:
-      "A first-person puzzle game where players solve environmental challenges using physics interactions, object manipulation, pressure plates, and exploration mechanics.",
-    tech: ["Unity", "C#", "Game Design"],
-    highlights: [
-      "Physics-driven interactions",
-      "Pressure plate logic systems",
-      "Readable spatial puzzles",
+    "slug": "last-grove",
+    "index": "02",
+    "title": "Last Grove",
+    "kind": "Tower defense",
+    "year": "Unity",
+    "description": "A 2D cartoon-style tower defense prototype set in a desert, with tower placement, upgrades, enemy waves, and a gold economy.",
+    "tech": [
+      "Unity",
+      "Strategy",
+      "Gameplay Systems"
     ],
-    accent: "#7BE0AD",
+    "highlights": [
+      "Collaborated on design and development with Manish Chetla and Mohith Mitta.",
+      "The project includes enemy pathfinding, wave management, modular towers, upgrades, economy, and UI systems."
+    ],
+    "accent": "#7BE0AD",
+    "image": "/projects/last-grove-cover.png",
+    "imageAlt": "Last Grove title screen in a cartoon desert",
+    "demoUrl": "https://manishchetla.itch.io/last-grove",
+    "role": "Design & Development",
+    "status": "Playable prototype"
   },
   {
-    slug: "flappy-adventure",
-    index: "03",
-    title: "Flappy Adventure",
-    kind: "Mobile arcade",
-    year: "Unity",
-    description:
-      "A modern reimagining of Flappy Bird featuring progression-based worlds, power-ups, boss battles, collectible coins, and multiple environments.",
-    tech: ["Unity", "Mobile", "C#"],
-    highlights: [
-      "Progression-based worlds",
-      "Power-ups & boss battles",
-      "Tuned for mobile performance",
+    "slug": "crazy-parkour",
+    "index": "03",
+    "title": "Crazy Parkour",
+    "kind": "Game jam project",
+    "year": "Unity",
+    "description": "A parkour-focused game built around fast-paced movement and traversal challenges.",
+    "tech": [
+      "Unity",
+      "Parkour",
+      "Game Jam"
     ],
-    accent: "#8FB8F0",
+    "highlights": [
+      "Developed the parkour game.",
+      "Created promotional concepts and release-phase marketing content."
+    ],
+    "accent": "#8FB8F0"
   },
   {
-    slug: "tower-defense",
-    index: "04",
-    title: "Tower Defense",
-    kind: "Strategy systems",
-    year: "Unity",
-    description:
-      "A strategic tower defense experience with multiple enemy waves, upgrade systems, balanced economy, and progressive level difficulty.",
-    tech: ["Unity", "AI", "Gameplay Systems"],
-    highlights: [
-      "Wave & pathfinding AI",
-      "Upgrade and economy balance",
-      "Difficulty curve tuning",
+    "slug": "fpp-parkour-game",
+    "index": "04",
+    "title": "FPP Parkour Game",
+    "kind": "Gameplay programming",
+    "year": "Unity",
+    "description": "A first-person parkour project featuring walking, sprinting, jumping, sliding, dashing, and wall running.",
+    "tech": [
+      "Unity",
+      "Movement Systems",
+      "CharacterController"
     ],
-    accent: "#E58C6A",
+    "highlights": [
+      "Implemented first-person movement and traversal mechanics.",
+      "Used CharacterController-based movement and layer-filtered wall detection for traversal."
+    ],
+    "accent": "#E58C6A"
   },
   {
-    slug: "roblox-adventure",
-    index: "05",
-    title: "Roblox Adventure",
-    kind: "Multiplayer experience",
-    year: "Roblox",
-    description:
-      "An interactive Roblox experience focusing on multiplayer gameplay mechanics, engaging environments, and polished player interactions.",
-    tech: ["Roblox Studio", "Lua", "Level Design"],
-    highlights: [
-      "Multiplayer gameplay mechanics",
-      "Environment blockout to polish",
-      "Player interaction feel",
+    "slug": "mask-man",
+    "index": "05",
+    "title": "Mask Man",
+    "kind": "2D platformer",
+    "year": "Unity",
+    "description": "An unfinished 2D platformer concept focused on player gameplay and level progression.",
+    "tech": [
+      "Unity",
+      "2D Platformer",
+      "Game Design"
     ],
-    accent: "#C29BF0",
-  },
+    "highlights": [
+      "Worked on gameplay implementation.",
+      "Contributed to game design documentation."
+    ],
+    "accent": "#C29BF0",
+    "status": "Unfinished prototype"
+  }
 ];
+
+export const achievements = [
+  {
+    "title": "Web Game Runner-up",
+    "organization": "IGDC",
+    "date": "2026",
+    "description": "Runner-up in the Web Game category."
+  },
+  {
+    "title": "Award Consideration",
+    "organization": "IGDC",
+    "description": "Selected for consideration in Best Web Game and Student Game of the Year."
+  },
+  {
+    "title": "Indie 60 & Spotlight Selection",
+    "organization": "IGDC",
+    "description": "Blast Box was selected for Indie 60 and Spotlight."
+  },
+  {
+    "title": "Fourth Place",
+    "organization": "Roblox Game Development Competition",
+    "description": "Secured fourth place in the competition."
+  },
+  {
+    "title": "Participant",
+    "organization": "Global Game Jam",
+    "date": "2025",
+    "description": "Participated in the international game development event."
+  }
+] as const;
 
 export type SkillGroup = {
   title: string;
@@ -171,7 +228,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Programming",
     caption: "How the systems think",
-    items: ["C#", "C++", "Lua", "Unreal Blueprints", "Visual Scripting"],
+    items: ["C#", "C++ Basics", "Unreal Blueprints"],
   },
   {
     title: "Game Development",
@@ -190,14 +247,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Tools",
     caption: "The daily pipeline",
-    items: [
-      "Git",
-      "GitHub",
-      "Visual Studio Code",
-      "Blender",
-      "Figma",
-      "Photoshop",
-    ],
+    items: ["TextMeshPro", "Dreamteck Splines", "Photon PUN", "Unity New Input System"],
   },
 ];
 
@@ -249,6 +299,7 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Process", href: "#process" },
   { label: "Work", href: "#work" },
+  { label: "Achievements", href: "#achievements" },
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ] as const;

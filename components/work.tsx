@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
+import Image from "next/image";
 import { useState } from "react";
 import { projects, type Project } from "@/lib/content";
 import { Reveal, SectionHeading, Spotlight } from "./primitives";
@@ -17,8 +18,8 @@ export function Work() {
 
         <Reveal delay={0.12}>
           <p className="mx-auto mt-6 max-w-lg text-center text-[0.9rem] leading-relaxed text-bone-dim">
-            Ten-plus builds across 2D platformers, mobile titles, 3D action
-            experiences and multiplayer concepts. Five worth opening up.
+            Selected games and prototypes spanning physics puzzles, tower
+            defense, parkour, and 2D platforming.
           </p>
         </Reveal>
 
@@ -65,6 +66,16 @@ function ProjectRow({
       >
         {/* Thumb slot */}
         <div className="relative hidden h-[86px] w-[130px] shrink-0 overflow-hidden rounded-xl border border-line bg-ink-3 sm:block">
+          {project.image ? (
+            <Image
+              src={project.image}
+              alt={project.imageAlt || ""}
+              fill
+              sizes="130px"
+              className="object-cover"
+            />
+          ) : (
+          <>
           <div
             aria-hidden
             className="grid-blueprint absolute inset-0 opacity-50"
@@ -78,6 +89,8 @@ function ProjectRow({
           <span className="absolute inset-0 flex items-center justify-center font-mono text-[0.55rem] tracking-[0.16em] text-ash uppercase">
             screenshot
           </span>
+          </>
+          )}
         </div>
 
         <div className="min-w-0 flex-1">
@@ -142,6 +155,17 @@ function ProjectRow({
             className="overflow-hidden"
           >
             <div className="border-t border-line px-4 py-5 md:px-6 md:py-6">
+              {project.image && (
+                <div className="relative mb-6 aspect-video w-full max-w-2xl overflow-hidden rounded-xl border border-line bg-ink-3">
+                  <Image
+                    src={project.image}
+                    alt={project.imageAlt || `${project.title} cover`}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 672px"
+                    className="object-contain"
+                  />
+                </div>
+              )}
               <div className="grid gap-6 md:grid-cols-2">
                 <div>
                   <p className="font-mono text-[0.6rem] tracking-[0.2em] text-ash uppercase">
@@ -168,9 +192,11 @@ function ProjectRow({
 
                 <dl className="space-y-0">
                   {[
+                    ...(project.role ? [{ k: "Role", v: project.role }] : []),
                     { k: "Engine", v: project.year },
                     { k: "Genre", v: project.kind },
                     { k: "Stack", v: project.tech.join(" · ") },
+                    ...(project.status ? [{ k: "Status", v: project.status }] : []),
                   ].map((row) => (
                     <div
                       key={row.k}
@@ -186,6 +212,16 @@ function ProjectRow({
                   ))}
                 </dl>
               </div>
+              {project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-6 inline-flex items-center gap-2 rounded-full border border-line-strong bg-ink-2/60 px-5 py-2.5 text-sm text-bone transition-colors hover:border-ember/50 hover:bg-ember/10"
+                >
+                  Play on itch.io <span aria-hidden>↗</span>
+                </a>
+              )}
             </div>
           </motion.div>
         )}

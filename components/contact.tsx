@@ -30,6 +30,12 @@ const channels = [
     href: person.linkedin,
     external: true,
   },
+  {
+    label: "itch.io",
+    value: "harshith-varma",
+    href: person.itch,
+    external: true,
+  },
 ];
 
 export function Contact() {
