@@ -89,7 +89,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 26, filter: "blur(10px)" }}
               animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
               transition={{ duration: 1, delay: 0.48, ease }}
-              className="mt-2 block text-3xl leading-[1.05] font-light text-ash sm:text-4xl md:text-5xl lg:text-[3.6rem]"
+              className="mt-2 block text-3xl leading-[1.05] font-normal text-bone-dim sm:text-4xl md:text-5xl lg:text-[3.6rem]"
             >
               crafting worlds you{" "}
               <span className="text-bone-dim italic">won&rsquo;t</span> want to

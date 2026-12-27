@@ -6,9 +6,8 @@
   --color-ink-3: #101016;
   --color-ink-4: #16161d;
   --color-bone: #edeae3;
-  --color-bone-dim: #9d9a92;
-  /* #817c73 on #07070a = 4.7:1 — passes AA for the small mono labels */
-  --color-ash: #817c73;
+  --color-bone-dim: #c8c5bd;
+  --color-ash: #aaa69e;
   --color-ember: #e9c46a;
   --color-ember-deep: #c9964a;
   --color-signal: #7be0ad;
@@ -170,7 +169,7 @@
   }
 
   .title-tail {
-    font-weight: 300;
+    font-weight: 400;
     color: var(--color-ash);
   }
 
@@ -191,12 +190,12 @@
     background-image:
       linear-gradient(
         to right,
-        rgba(237, 234, 227, 0.045) 1px,
+        rgba(237, 234, 227, 0.018) 1px,
         transparent 1px
       ),
       linear-gradient(
         to bottom,
-        rgba(237, 234, 227, 0.045) 1px,
+        rgba(237, 234, 227, 0.018) 1px,
         transparent 1px
       );
     background-size: 72px 72px;
@@ -251,7 +250,7 @@
   inset: -150%;
   z-index: 60;
   pointer-events: none;
-  opacity: 0.035;
+  opacity: 0.008;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 320 320' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   animation: grain-shift 7s steps(9) infinite;
   will-change: transform;
