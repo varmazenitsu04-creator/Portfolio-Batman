@@ -251,35 +251,6 @@ export const skillGroups: SkillGroup[] = [
   },
 ];
 
-export type ProcessStep = {
-  no: string;
-  title: string;
-  body: string;
-};
-
-export const processSteps: ProcessStep[] = [
-  {
-    no: "01",
-    title: "Prototype",
-    body: "Block out the mechanic fast and play it. If the core loop does not feel good grey-boxed, no amount of art will save it.",
-  },
-  {
-    no: "02",
-    title: "Systemize",
-    body: "Turn the prototype into reusable gameplay systems — data-driven, designer-friendly, and easy to extend across levels.",
-  },
-  {
-    no: "03",
-    title: "Design the space",
-    body: "Shape levels around the mechanic. Pacing, sightlines, and player guidance decide whether a world is worth exploring.",
-  },
-  {
-    no: "04",
-    title: "Polish & optimize",
-    body: "Feel, feedback, and frame budget. Tune juice, cut the cost, test on target hardware, then get it in front of players.",
-  },
-];
-
 export const marqueeItems = [
   "Unity",
   "Unreal Engine",
@@ -297,7 +268,6 @@ export const marqueeItems = [
 
 export const navLinks = [
   { label: "About", href: "#about" },
-  { label: "Process", href: "#process" },
   { label: "Work", href: "#work" },
   { label: "Achievements", href: "#achievements" },
   { label: "Skills", href: "#skills" },

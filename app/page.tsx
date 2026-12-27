@@ -7,7 +7,6 @@ import { Marquee } from "@/components/marquee";
 import { MotionProvider } from "@/components/motion-provider";
 import { Nav } from "@/components/nav";
 import { Atmosphere, ScrollProgress } from "@/components/primitives";
-import { Process } from "@/components/process";
 import { Skills } from "@/components/skills";
 import { Work } from "@/components/work";
 
@@ -21,7 +20,6 @@ export default function Home() {
         <Hero />
         <Marquee />
         <About />
-        <Process />
         <Work />
         <Achievements />
         <Skills />
