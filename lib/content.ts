@@ -9,13 +9,13 @@ export const person = {
   name: "Harshith Varma",
   firstName: "Harshith",
   lastName: "Varma",
-  role: "Game Designer",
+  role: "Game Programmer & Game Designer",
   headline: "Crafting worlds you won't want to leave.",
   heroDescription:
     "I design immersive gameplay experiences that blend creativity with technical precision. From gameplay mechanics and level design to polished prototypes, I build games that are engaging, optimized, and memorable.",
   intro:
     "I create immersive gameplay experiences using Unity, Unreal Engine, and Roblox Studio. Passionate about gameplay programming, level design, AI systems, and interactive environments.",
-  availability: "Game Designer · Open to AAA Studio Opportunities",
+  availability: "Open to Game Studio Roles",
   location: "Hyderabad, India",
   email: "harshithvarma50@gmail.com",
   phone: "+91 9908896811",
