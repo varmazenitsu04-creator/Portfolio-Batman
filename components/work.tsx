@@ -219,7 +219,7 @@ function ProjectRow({
                   rel="noreferrer"
                   className="mt-6 inline-flex items-center gap-2 rounded-full border border-line-strong bg-ink-2/60 px-5 py-2.5 text-sm text-bone transition-colors hover:border-ember/50 hover:bg-ember/10"
                 >
-                  Play on itch.io <span aria-hidden>↗</span>
+                  {project.year === "Roblox Studio" ? "Play on Roblox" : "Play on itch.io"} <span aria-hidden>↗</span>
                 </a>
               )}
             </div>
