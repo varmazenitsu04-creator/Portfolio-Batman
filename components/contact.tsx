@@ -36,6 +36,12 @@ const channels = [
     href: person.itch,
     external: true,
   },
+  {
+    label: "Discord",
+    value: "Discord profile",
+    href: person.discord,
+    external: true,
+  },
 ];
 
 export function Contact() {

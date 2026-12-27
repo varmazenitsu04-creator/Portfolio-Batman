@@ -24,6 +24,7 @@ export const person = {
   linkedin: "https://linkedin.com/in/harshith-varma-ba657729a",
   resume: "/resume.pdf",
   itch: "https://harshith-varma.itch.io/",
+  discord: "https://discord.com/users/1058773565522067557",
   careerGoal:
     "Join a professional game studio and create immersive, polished gameplay experiences.",
   focus: [
@@ -184,13 +185,15 @@ export const projects: Project[] = [
   {
     slug: "roblox-experience",
     index: "06",
-    title: "Roblox Experience",
+    title: "Human Blast Canon",
     kind: "Roblox game",
     year: "Roblox Studio",
-    description: "A playable Roblox game. Open the experience on Roblox to explore it.",
+    description: "A playable Roblox game centered on launching for distance.",
     tech: ["Roblox Studio", "Roblox"],
     highlights: ["Playable Roblox experience"],
     accent: "#C29BF0",
+    image: "/projects/human-blast-canon.jpg",
+    imageAlt: "Human Blast Canon Roblox game cover",
     demoUrl: "https://www.roblox.com/share?code=8684e43c098c7b4a9b987d3752c34c95&type=ExperienceDetails&stamp=1798349585489"
   }
 ];
