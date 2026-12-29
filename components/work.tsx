@@ -55,7 +55,7 @@ function ProjectRow({
   return (
     <Spotlight
       color={rgb}
-      className="panel panel-hover sweep-on-hover group hover:border-line-strong"
+      className="panel project-hover sweep-on-hover group hover:border-line-strong"
     >
       <button
         type="button"
@@ -72,7 +72,7 @@ function ProjectRow({
               alt={project.imageAlt || ""}
               fill
               sizes="130px"
-              className="object-cover"
+              className="object-cover transition-transform duration-500 ease-out group-hover:scale-110 motion-reduce:transform-none"
             />
           ) : (
           <>

@@ -248,13 +248,17 @@ function HeroCard({
     <motion.article
       initial={{ opacity: 0, y: 60, rotate: rotate * 2.2, scale: 0.94 }}
       animate={{ opacity: 1, y: 0, rotate, scale: 1 }}
-      transition={{ duration: 1.2, delay: slot.delay, ease }}
       style={
         stacked
           ? undefined
           : { left: slot.left, top: slot.top, x: tx, y: ty }
       }
-      whileHover={{ scale: 1.045, zIndex: 20 }}
+      whileHover={{ scale: 1.06, zIndex: 20 }}
+      transition={{
+        default: { duration: 1.2, delay: slot.delay, ease },
+        scale: { type: "spring", stiffness: 220, damping: 24, mass: 0.7 },
+        zIndex: { duration: 0 },
+      }}
       className={
         stacked
           ? "w-full"
@@ -263,7 +267,7 @@ function HeroCard({
     >
       <motion.div
         style={{ rotateX: rx, rotateY: ry, transformPerspective: 900 }}
-        className="sweep-on-hover group relative overflow-hidden rounded-2xl border border-line bg-ink-2/80 p-4 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.95)] backdrop-blur-sm transition-colors duration-500 hover:border-line-strong sm:p-5"
+        className="sweep-on-hover group relative overflow-hidden rounded-2xl border border-line bg-ink-2/80 p-4 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.95)] backdrop-blur-sm transition-[border-color,box-shadow] duration-500 hover:border-line-strong hover:shadow-[0_28px_70px_-30px_rgba(0,0,0,0.95)] sm:p-5"
       >
         {image ? (
           <Image
