@@ -82,22 +82,8 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "roblox-experience",
-    index: "01",
-    title: "Human Blast Canon",
-    kind: "Roblox game",
-    year: "Roblox Studio",
-    description: "A playable Roblox game centered on launching for distance.",
-    tech: ["Roblox Studio", "Roblox"],
-    highlights: ["Playable Roblox experience"],
-    accent: "#C29BF0",
-    image: "/projects/human-blast-canon.jpg",
-    imageAlt: "Human Blast Canon Roblox game cover",
-    demoUrl: "https://www.roblox.com/share?code=8684e43c098c7b4a9b987d3752c34c95&type=ExperienceDetails&stamp=1798349585489"
-  },
-  {
     "slug": "blastbox",
-    "index": "02",
+    "index": "01",
     "title": "BlastBox",
     "kind": "Physics puzzle",
     "year": "Unity",
@@ -117,6 +103,20 @@ export const projects: Project[] = [
     "demoUrl": "https://manishchetla.itch.io/blastbox",
     "role": "Lead Game Designer · Game Developer",
     "status": "IGDC runner-up"
+  },
+  {
+    slug: "roblox-experience",
+    index: "02",
+    title: "Human Blast Canon",
+    kind: "Roblox game",
+    year: "Roblox Studio",
+    description: "A playable Roblox game centered on launching for distance.",
+    tech: ["Roblox Studio", "Roblox"],
+    highlights: ["Playable Roblox experience"],
+    accent: "#C29BF0",
+    image: "/projects/human-blast-canon.jpg",
+    imageAlt: "Human Blast Canon Roblox game cover",
+    demoUrl: "https://www.roblox.com/share?code=8684e43c098c7b4a9b987d3752c34c95&type=ExperienceDetails&stamp=1798349585489"
   },
   {
     "slug": "last-grove",
