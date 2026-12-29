@@ -54,7 +54,7 @@ export const stats: Stat[] = [
   { value: 6, label: "Selected projects" },
   { value: 3, label: "Game engines" },
   { value: 2, label: "Programming languages" },
-  { value: 2, suffix: "nd", label: "IGDC Web Game" },
+  { value: 2, suffix: "nd", label: "IGDC Web Game of the Year Runner-up" },
 ];
 
 export const statusLines = [

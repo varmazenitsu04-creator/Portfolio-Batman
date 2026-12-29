@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useMotionValue, useScroll, useSpring, useTransform } from "motion/react";
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { person, projects } from "@/lib/content";
 import { Magnetic, Scramble } from "./primitives";
@@ -189,6 +190,8 @@ export function Hero() {
                 engine={project.year}
                 accent={project.accent}
                 index={project.index}
+                image={project.image}
+                imageAlt={project.imageAlt}
               />
             );
           })}
@@ -219,6 +222,8 @@ function HeroCard({
   engine,
   accent,
   index,
+  image,
+  imageAlt,
 }: {
   slot: (typeof CARD_LAYOUT)[number];
   stacked: boolean;
@@ -229,6 +234,8 @@ function HeroCard({
   engine: string;
   accent: string;
   index: string;
+  image?: string;
+  imageAlt?: string;
 }) {
   const tx = useTransform(mx, (v) => v * -26 * slot.depth);
   const ty = useTransform(my, (v) => v * -18 * slot.depth);
@@ -258,6 +265,36 @@ function HeroCard({
         style={{ rotateX: rx, rotateY: ry, transformPerspective: 900 }}
         className="sweep-on-hover group relative overflow-hidden rounded-2xl border border-line bg-ink-2/80 p-4 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.95)] backdrop-blur-sm transition-colors duration-500 hover:border-line-strong sm:p-5"
       >
+        {image ? (
+          <Image
+            src={image}
+            alt={imageAlt || `${title} cover`}
+            fill
+            sizes="(max-width: 639px) 45vw, 300px"
+            className="object-cover"
+          />
+        ) : (
+          <svg
+            aria-hidden
+            viewBox="0 0 300 160"
+            preserveAspectRatio="xMidYMid slice"
+            className="absolute inset-0 h-full w-full"
+          >
+            <rect width="300" height="160" fill="#101016" />
+            <g fill={accent} opacity=".35">
+              <path d="M-20 112 70 70 125 88 36 133Z" />
+              <path d="M80 75 158 35 206 51 128 92Z" />
+              <path d="M166 42 245 9 310 26 227 61Z" />
+            </g>
+            <g fill="none" stroke={accent} strokeWidth="1.5" opacity=".7">
+              <path d="m-20 112 90-42 55 18-89 45Z m100-37 78-40 48 16-78 41Z m86-33 79-33 65 17-83 35Z" />
+            </g>
+          </svg>
+        )}
+        <div
+          aria-hidden
+          className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/20"
+        />
         <div
           aria-hidden
           className="absolute -top-16 -right-10 h-32 w-32 rounded-full opacity-40 blur-3xl transition-opacity duration-700 group-hover:opacity-80"
@@ -270,7 +307,7 @@ function HeroCard({
         />
         <div className="relative flex h-[110px] flex-col justify-between sm:h-[128px]">
           <div className="flex items-center justify-between">
-            <span className="font-mono text-[0.6rem] tracking-[0.2em] text-ash">
+            <span className="font-mono text-[0.6rem] tracking-[0.2em] text-bone">
               {index}
             </span>
             <span
@@ -279,10 +316,10 @@ function HeroCard({
             />
           </div>
           <div>
-            <p className="font-mono text-[0.58rem] uppercase tracking-[0.16em] text-ash">
+            <p className="font-mono text-[0.58rem] uppercase tracking-[0.16em] text-bone-dim">
               {engine} · {kind}
             </p>
-            <h3 className="mt-1 font-display text-base font-semibold sm:text-lg">
+            <h3 className="mt-1 font-display text-base font-semibold text-bone sm:text-lg">
               {title}
             </h3>
           </div>
