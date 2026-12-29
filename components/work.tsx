@@ -9,7 +9,7 @@ import { Reveal, SectionHeading, Spotlight } from "./primitives";
 const ease = [0.16, 1, 0.3, 1] as const;
 
 export function Work() {
-  const [open, setOpen] = useState<string | null>(projects[0]?.slug ?? null);
+  const [open, setOpen] = useState<string | null>(null);
 
   return (
     <section id="work" className="relative z-10 scroll-mt-28 py-24 md:py-36">

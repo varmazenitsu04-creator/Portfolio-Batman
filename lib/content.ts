@@ -51,7 +51,7 @@ export type Stat = {
 };
 
 export const stats: Stat[] = [
-  { value: 6, label: "Selected projects" },
+  { value: 5, label: "Selected projects" },
   { value: 3, label: "Game engines" },
   { value: 2, label: "Programming languages" },
   { value: 2, suffix: "nd", label: "IGDC Web Game of the Year Runner-up" },
@@ -82,8 +82,22 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "roblox-experience",
+    index: "01",
+    title: "Human Blast Canon",
+    kind: "Roblox game",
+    year: "Roblox Studio",
+    description: "A playable Roblox game centered on launching for distance.",
+    tech: ["Roblox Studio", "Roblox"],
+    highlights: ["Playable Roblox experience"],
+    accent: "#C29BF0",
+    image: "/projects/human-blast-canon.jpg",
+    imageAlt: "Human Blast Canon Roblox game cover",
+    demoUrl: "https://www.roblox.com/share?code=8684e43c098c7b4a9b987d3752c34c95&type=ExperienceDetails&stamp=1798349585489"
+  },
+  {
     "slug": "blastbox",
-    "index": "01",
+    "index": "02",
     "title": "BlastBox",
     "kind": "Physics puzzle",
     "year": "Unity",
@@ -106,7 +120,7 @@ export const projects: Project[] = [
   },
   {
     "slug": "last-grove",
-    "index": "02",
+    "index": "03",
     "title": "Last Grove",
     "kind": "Tower defense",
     "year": "Unity",
@@ -129,7 +143,7 @@ export const projects: Project[] = [
   },
   {
     "slug": "crazy-parkour",
-    "index": "03",
+    "index": "04",
     "title": "Crazy Parkour",
     "kind": "Game jam project",
     "year": "Unity",
@@ -144,24 +158,6 @@ export const projects: Project[] = [
       "Created promotional concepts and release-phase marketing content."
     ],
     "accent": "#8FB8F0"
-  },
-  {
-    "slug": "fpp-parkour-game",
-    "index": "04",
-    "title": "FPP Parkour Game",
-    "kind": "Gameplay programming",
-    "year": "Unity",
-    "description": "A first-person parkour project featuring walking, sprinting, jumping, sliding, dashing, and wall running.",
-    "tech": [
-      "Unity",
-      "Movement Systems",
-      "CharacterController"
-    ],
-    "highlights": [
-      "Implemented first-person movement and traversal mechanics.",
-      "Used CharacterController-based movement and layer-filtered wall detection for traversal."
-    ],
-    "accent": "#E58C6A"
   },
   {
     "slug": "mask-man",
@@ -181,20 +177,6 @@ export const projects: Project[] = [
     ],
     "accent": "#C29BF0",
     "status": "Unfinished prototype"
-  },
-  {
-    slug: "roblox-experience",
-    index: "06",
-    title: "Human Blast Canon",
-    kind: "Roblox game",
-    year: "Roblox Studio",
-    description: "A playable Roblox game centered on launching for distance.",
-    tech: ["Roblox Studio", "Roblox"],
-    highlights: ["Playable Roblox experience"],
-    accent: "#C29BF0",
-    image: "/projects/human-blast-canon.jpg",
-    imageAlt: "Human Blast Canon Roblox game cover",
-    demoUrl: "https://www.roblox.com/share?code=8684e43c098c7b4a9b987d3752c34c95&type=ExperienceDetails&stamp=1798349585489"
   }
 ];
 
